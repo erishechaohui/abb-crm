@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    background: #eef2f6;
+    color: #172538;
+    font-family: system-ui, sans-serif;
+}
+
+body {
+    width: calc(100% - 2rem);
+    max-width: 1050px;
+    margin: 2rem auto;
+    padding: 1.75rem;
+    background: white;
+    border: 1px solid #d8e2ed;
+    border-radius: 12px;
+    line-height: 1.5;
+}
+
+.auth-page {
+    max-width: 460px;
+    margin-top: 8vh;
+}
+
+h1, h2 {
+    line-height: 1.2;
+}
+
+h1 {
+    margin: 0 0 1rem;
+}
+
+h2 {
+    margin-top: 1.75rem;
+}
+
+a {
+    color: #174c82;
+    font-weight: 600;
+}
+
+.page-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1rem;
+}
+
+form {
+    margin: 1rem 0;
+}
+
+label {
+    font-weight: 600;
+}
+
+input:not([type="hidden"]), select, textarea {
+    display: block;
+    width: 100%;
+    max-width: 30rem;
+    margin: 0.25rem 0 0.75rem;
+    padding: 0.55rem 0.65rem;
+    border: 1px solid #abbace;
+    border-radius: 6px;
+    background: white;
+    color: inherit;
+    font: inherit;
+}
+
+textarea {
+    min-height: 6rem;
+    resize: vertical;
+}
+
+button {
+    padding: 0.6rem 0.9rem;
+    border: 0;
+    border-radius: 6px;
+    background: #174c82;
+    color: white;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #11385f;
+}
+
+:focus-visible {
+    outline: 2px solid #174c82;
+    outline-offset: 3px;
+}
+
+form[method="get"] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.75rem;
+    background: #eef4fa;
+    border-radius: 8px;
+}
+
+form[method="get"] input:not([type="hidden"]),
+form[method="get"] select {
+    width: auto;
+    max-width: 100%;
+    margin: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 0.65rem 0.8rem;
+    border-bottom: 1px solid #d8e2ed;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: #eef4fa;
+}
+
+td form {
+    margin: 0;
+}
+
+@media (max-width: 640px) {
+    body {
+        margin: 1rem auto;
+        padding: 1rem;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
